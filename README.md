@@ -47,7 +47,7 @@ I can take a project from first prototype to final release on my own, or join a 
 
 ## Contact
 
-- **Portfolio:** [https://anujchouhan.com/](https://anujchouhan.com/)
+- **Portfolio:** [anujchouhan.com](https://anujchouhan.com/?utm_source=github&utm_medium=social&utm_campaign=profile)
 - **LinkedIn:** [linkedin.com/in/anuj-chouhan](https://www.linkedin.com/in/anuj-chouhan)
 - **Email:** [anujchouhan112@gmail.com](mailto:anujchouhan112@gmail.com)
 - **Stack Overflow:** [anuj-chouhan](https://stackoverflow.com/users/27171799/anuj-chouhan)
