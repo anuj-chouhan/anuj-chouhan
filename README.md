@@ -1,7 +1,7 @@
 <h1 align="center">Anuj Chouhan</h1>
 
 <p align="center">
-  <strong>Unity Developer · Game Developer · XR Developer</strong><br />
+  <strong>Unity Developer | Gameplay, AI &amp; XR | C#</strong><br />
   Unity · C# · Game Development · AR / VR / MR
 </p>
 
