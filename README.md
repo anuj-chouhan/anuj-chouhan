@@ -35,7 +35,7 @@ I can take a project from first prototype to final release on my own, or join a 
 | **Backend, Cloud & Monetization** | Firebase SDKs · Microsoft PlayFab · Unity IAP · Google AdMob · IronSource / LevelPlay · Remote Config · Player Authentication |
 | **XR / AR / VR / MR** | AR Foundation · OpenXR · Meta XR SDK · XR Interaction Toolkit (XRI) · XR Hands · Imagine AR SDK |
 | **Performance & Optimization** | Unity Profiler · Memory Profiler · Frame Debugger · Object Pooling · Draw Call Optimization · Mobile Optimization |
-| **AI & Machine Learning** | Unity ML-Agents · Convai · Generative AI · AI-Assisted Development |
+| **AI & Machine Learning** | Unity ML-Agents · Convai · Generative AI · AI-Assisted Development · AI API Integration |
 | **Version Control** | Git · GitHub · Git LFS · Unity Version Control · SourceTree |
 | **Game Programming** | C# · C++ · Object-Oriented Programming (OOP) · Design Patterns · SOLID Principles · ScriptableObjects · Coroutines · Async/Await · Data Structures & Algorithms · REST APIs · JSON / Serialization · State Machines · Custom Editors · Game Architecture · Dependency Injection |
 | **Development Tools** | Visual Studio · Visual Studio Code · JetBrains Rider |
